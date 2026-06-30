@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Logs and generated output
+Logs/
+Output/
+
+# Sensitive or local data
+*.pdf
+*.PDF
+*.xlsx
+*.xls
+*.csv
+*.json
+*.env
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
